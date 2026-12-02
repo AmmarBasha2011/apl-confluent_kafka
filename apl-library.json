@@ -1,0 +1,18 @@
+{
+  "name": "confluent_kafka",
+  "version": "1.0.0",
+  "title": "مكتبة confluent_kafka للغة APL",
+  "description": "عميل Kafka من Confluent. كلمات عربية للغة APL تلف حزمة confluent_kafka.",
+  "entry": "confluent_kafka_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "confluent-kafka"
+  ],
+  "keywords": [
+    "apl",
+    "arabic",
+    "confluent_kafka"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-confluent_kafka"
+}
